@@ -1,0 +1,18 @@
+{
+  "letters": [
+    {
+      "id": "winter-2026-welcome",
+      "title": "Winter has reached the harbor",
+      "body": "A new winter tide every day until January 5: ice floes, fog banks, Blizzard and the Frozen Isle. Finish a match on each of the 12 Days of Tides from Christmas Day to fill your passport.",
+      "from": "2026-12-01T08:00:00Z",
+      "until": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "lighthouse-night-2026",
+      "title": "Lighthouse Night is coming",
+      "body": "On the longest night, December 21 from midnight to 6am Pacific, every ship sunk anywhere in the world lights the harbor lighthouse. Sink ships online or against the computer and help light the beam.",
+      "from": "2026-12-20T08:00:00Z",
+      "until": "2026-12-22T14:00:00Z"
+    }
+  ]
+}
