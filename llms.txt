@@ -1,0 +1,8 @@
+# Gatefold
+
+> Gatefold makes small games for iPhone and iPad. Contact: gatefoldapps@gmail.com
+
+## Crease Fire
+- [Crease Fire](https://gatefoldapps.github.io/crease-fire/): a free paper sea battle game for iPhone and iPad (iOS 18 or later). Each player hides five ships on a graph-paper grid and takes turns calling shots to sink the other's fleet. Play friends online or any captain through Game Center (the Daily Tide), pass and play on one device, or a Voyage campaign against computer captains offline. A daily solo puzzle, Today's Fleet, is the same for everyone. Free to download; one optional Full Game Unlock, no subscription, no ads, no tracking.
+- [App Store](https://apps.apple.com/us/app/crease-fire/id6823914164)
+- [Privacy policy](https://gatefoldapps.github.io/crease-fire/privacy/)
